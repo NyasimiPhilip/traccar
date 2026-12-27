@@ -3,3 +3,8 @@
 	url = ../traccar-web.git
 	branch = maxguard-rebrand
 	ignore = all
+[submodule "traccar-client"]
+	path = traccar-client
+	url = ../traccar-client.git
+	branch = maxguard-rebrand
+	ignore = all
